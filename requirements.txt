@@ -1,0 +1,14 @@
+
+streamlit
+google-generativeai
+python-dotenv
+chromadb
+sentence-transformers
+langchain-text-splitters
+PyPDF2
+python-docx
+torch
+transformers
+numpy
+tqdm
+
